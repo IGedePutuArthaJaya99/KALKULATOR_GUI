@@ -14,3 +14,20 @@ C:\KONSTRUKSIPL\KALKULATORPROGRAM_103082400036\PRAKTIKUM2_103082400036\obj\Debug
 C:\KONSTRUKSIPL\KALKULATORPROGRAM_103082400036\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.pdb
 C:\KONSTRUKSIPL\KALKULATORPROGRAM_103082400036\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.genruntimeconfig.cache
 C:\KONSTRUKSIPL\KALKULATORPROGRAM_103082400036\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\ref\PRAKTIKUM2_103082400036.dll
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\bin\Debug\net10.0-windows\PRAKTIKUM2_103082400036.exe
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\bin\Debug\net10.0-windows\PRAKTIKUM2_103082400036.deps.json
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\bin\Debug\net10.0-windows\PRAKTIKUM2_103082400036.runtimeconfig.json
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\bin\Debug\net10.0-windows\PRAKTIKUM2_103082400036.dll
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\bin\Debug\net10.0-windows\PRAKTIKUM2_103082400036.pdb
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.Form1.resources
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.csproj.GenerateResource.cache
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.AssemblyInfoInputs.cache
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.AssemblyInfo.cs
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.csproj.CoreCompileInputs.cache
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.sourcelink.json
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.dll
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\refint\PRAKTIKUM2_103082400036.dll
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.pdb
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\PRAKTIKUM2_103082400036.genruntimeconfig.cache
+C:\Users\asus\OneDrive\Documents\Tugas kuliah Salman\Semester 4\Konstruksi Perangkat Lunak\KALKULATOR_GUI\PRAKTIKUM2_103082400036\obj\Debug\net10.0-windows\ref\PRAKTIKUM2_103082400036.dll
