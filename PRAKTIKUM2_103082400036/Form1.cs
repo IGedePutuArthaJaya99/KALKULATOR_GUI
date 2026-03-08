@@ -181,12 +181,10 @@ namespace PRAKTIKUM2_103082400036
 
         private void button10_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(textBox1.Text))
+            if (textBox1.Text.Length > 0)
             {
-                MessageBox.Show("Input anda kosong");
-                return;
+                textBox1.Text = textBox1.Text.Remove(textBox1.Text.Length - 1);
             }
-            textBox1.Clear();
         }
 
         private void button20_Click(object sender, EventArgs e)

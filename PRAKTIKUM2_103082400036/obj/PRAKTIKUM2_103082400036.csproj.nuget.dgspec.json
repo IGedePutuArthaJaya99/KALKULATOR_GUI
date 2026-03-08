@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\KONSTRUKSIPL\\KALKULATORPROGRAM_103082400036\\PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj": {}
+    "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj": {}
   },
   "projects": {
-    "C:\\KONSTRUKSIPL\\KALKULATORPROGRAM_103082400036\\PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj": {
+    "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\KONSTRUKSIPL\\KALKULATORPROGRAM_103082400036\\PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj",
+        "projectUniqueName": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj",
         "projectName": "PRAKTIKUM2_103082400036",
-        "projectPath": "C:\\KONSTRUKSIPL\\KALKULATORPROGRAM_103082400036\\PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj",
-        "packagesPath": "C:\\Users\\ASUS ROG\\.nuget\\packages\\",
-        "outputPath": "C:\\KONSTRUKSIPL\\KALKULATORPROGRAM_103082400036\\PRAKTIKUM2_103082400036\\obj\\",
+        "projectPath": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj",
+        "packagesPath": "C:\\Users\\asus\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\PRAKTIKUM2_103082400036\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\ASUS ROG\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\asus\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
