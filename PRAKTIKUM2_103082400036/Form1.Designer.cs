@@ -58,9 +58,9 @@
             // textBox1
             // 
             textBox1.Font = new Font("Segoe UI", 14F);
-            textBox1.Location = new Point(138, 26);
+            textBox1.Location = new Point(24, 26);
             textBox1.Name = "textBox1";
-            textBox1.Size = new Size(293, 39);
+            textBox1.Size = new Size(407, 39);
             textBox1.TabIndex = 0;
             textBox1.TextChanged += textBox1_TextChanged;
             // 
@@ -68,7 +68,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 14F);
-            label1.Location = new Point(24, 29);
+            label1.Location = new Point(181, 68);
             label1.Name = "label1";
             label1.Size = new Size(76, 32);
             label1.TabIndex = 1;

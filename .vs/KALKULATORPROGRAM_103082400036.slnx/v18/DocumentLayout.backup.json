@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9DF8AB60-51C7-63B0-AA89-EE9DB722D3B6}|PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj|c:\\users\\asus\\onedrive\\documents\\tugas_kuliah_salman\\semester 4\\konstruksi perangkat lunak\\kalkulator_gui\\praktikum2_103082400036\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DF8AB60-51C7-63B0-AA89-EE9DB722D3B6}|PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj|solutionrelative:praktikum2_103082400036\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9DF8AB60-51C7-63B0-AA89-EE9DB722D3B6}|PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj|c:\\users\\asus\\onedrive\\documents\\tugas_kuliah_salman\\semester 4\\konstruksi perangkat lunak\\kalkulator_gui\\praktikum2_103082400036\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{9DF8AB60-51C7-63B0-AA89-EE9DB722D3B6}|PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj|C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\praktikum2_103082400036\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{9DF8AB60-51C7-63B0-AA89-EE9DB722D3B6}|PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj|solutionrelative:praktikum2_103082400036\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1F64676B-5959-46E8-951D-CD847556D812}|PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj|C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\praktikum2_103082400036\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{1F64676B-5959-46E8-951D-CD847556D812}|PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj|solutionrelative:praktikum2_103082400036\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF8AB60-51C7-63B0-AA89-EE9DB722D3B6}|PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj|c:\\users\\asus\\onedrive\\documents\\tugas_kuliah_salman\\semester 4\\konstruksi perangkat lunak\\kalkulator_gui\\praktikum2_103082400036\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF8AB60-51C7-63B0-AA89-EE9DB722D3B6}|PRAKTIKUM2_103082400036\\PRAKTIKUM2_103082400036.csproj|solutionrelative:praktikum2_103082400036\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,17 +22,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\PRAKTIKUM2_103082400036\\Form1.cs",
               "RelativeDocumentMoniker": "PRAKTIKUM2_103082400036\\Form1.cs",
               "ToolTip": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\PRAKTIKUM2_103082400036\\Form1.cs",
               "RelativeToolTip": "PRAKTIKUM2_103082400036\\Form1.cs",
-              "ViewState": "AgIAAKUAAAAAAAAAAAAowLkAAABEAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwBUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-04T06:04:32.87Z",
               "IsPinned": true,
@@ -44,7 +44,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\PRAKTIKUM2_103082400036\\Form1.cs",
               "RelativeDocumentMoniker": "PRAKTIKUM2_103082400036\\Form1.cs",
@@ -56,7 +56,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Semester 4\\Konstruksi Perangkat Lunak\\KALKULATOR_GUI\\PRAKTIKUM2_103082400036\\Form1.cs",
               "RelativeDocumentMoniker": "PRAKTIKUM2_103082400036\\Form1.cs",
